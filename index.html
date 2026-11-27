@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranvi Aggarwal | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">PA<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="intro">HELLO, I'M</p>
+
+            <h1>Pranvi <span>Aggarwal</span></h1>
+
+            <h2>B.Tech CSE DS Student & <span class="typing"></span></h2>
+
+            <p class="hero-description">
+                Exploring the world of technology through programming,
+                artificial intelligence and problem-solving.
+                Always learning, building and growing.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">Explore My Work</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/" target="_blank" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="mailto:your.email@example.com" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="profile-card">
+                <div class="code-header">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="code-content">
+                    <p><span class="purple">const</span> developer = {</p>
+                    <p class="indent">name: <span class="green">"Pranvi"</span>,</p>
+                    <p class="indent">interests: [</p>
+                    <p class="indent2"><span class="green">"Programming"</span>,</p>
+                    <p class="indent2"><span class="green">"AI & ML"</span>,</p>
+                    <p class="indent2"><span class="green">"Problem Solving"</span></p>
+                    <p class="indent">],</p>
+                    <p class="indent">mindset: <span class="green">"Keep Learning"</span></p>
+                    <p>};</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-heading">
+            <p class="section-label">GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-content">
+            <div class="about-text">
+                <h3>A curious mind with a passion for technology.</h3>
+
+                <p>
+                    I'm Pranvi Aggarwal, an engineering student with an interest
+                    in programming, artificial intelligence and emerging technologies.
+                </p>
+
+                <p>
+                    I have foundational knowledge of C and C++ and am continuously
+                    working on improving my coding and problem-solving abilities.
+                    I have also explored Machine Learning, Applied AI and Cloud Computing.
+                </p>
+
+                <p>
+                    I believe in learning by doing, exploring new ideas and
+                    turning knowledge into practical projects.
+                </p>
+            </div>
+
+            <div class="about-stats">
+                <div class="stat-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Programming</h3>
+                    <p>Learning & Building</p>
+                </div>
+
+                <div class="stat-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>AI & ML</h3>
+                    <p>Exploring Technologies</p>
+                </div>
+
+                <div class="stat-card">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Problem Solving</h3>
+                    <p>Growing Every Day</p>
+                </div>
+
+                <div class="stat-card">
+                    <i class="fas fa-rocket"></i>
+                    <h3>Growth Mindset</h3>
+                    <p>Always Improving</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="section alternate-section">
+        <div class="section-heading">
+            <p class="section-label">WHAT I WORK WITH</p>
+            <h2>My <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-category">
+                <i class="fas fa-laptop-code"></i>
+                <h3>Programming</h3>
+                <div class="skill-tags">
+                    <span>C</span>
+                    <span>C++</span>
+                    <span>Python</span>
+                    <span>Problem Solving</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <i class="fas fa-robot"></i>
+                <h3>AI & Technology</h3>
+                <div class="skill-tags">
+                    <span>Machine Learning</span>
+                    <span>Applied AI</span>
+                    <span>Cloud Computing</span>
+                    <span>AWS Fundamentals</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <i class="fas fa-globe"></i>
+                <h3>Web Development</h3>
+                <div class="skill-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <i class="fas fa-users"></i>
+                <h3>Professional Skills</h3>
+                <div class="skill-tags">
+                    <span>Communication</span>
+                    <span>Teamwork</span>
+                    <span>Continuous Learning</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="section-heading">
+            <p class="section-label">MY ACADEMIC JOURNEY</p>
+            <h2><span>Education</span></h2>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-content">
+                    <span class="timeline-date">Present</span>
+                    <h3>Bachelor's Degree in Engineering</h3>
+                    <h4>KIET Group of Institutions</h4>
+                    <p>
+                        Building a strong foundation in engineering,
+                        programming and emerging technologies.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Experience Section -->
+    <section id="experience" class="section alternate-section">
+        <div class="section-heading">
+            <p class="section-label">MY LEARNING JOURNEY</p>
+            <h2>Experience & <span>Certifications</span></h2>
+        </div>
+
+        <div class="experience-card">
+            <div class="experience-icon">
+                <i class="fas fa-certificate"></i>
+            </div>
+
+            <div>
+                <p class="experience-type">INTERNSHIP</p>
+                <h3>Machine Learning & Applied AI</h3>
+                <h4>AICTE / IBM SkillsBuild</h4>
+
+                <p>
+                    Gained exposure to Machine Learning and Applied AI
+                    concepts through an internship and explored their
+                    applications in real-world technology.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="section-heading">
+            <p class="section-label">WHAT I'M BUILDING</p>
+            <h2>My <span>Projects</span></h2>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="project-icon">
+                    <i class="fas fa-user"></i>
+                </div>
+
+                <h3>Personal Portfolio Website</h3>
+
+                <p>
+                    A responsive personal portfolio website built using
+                    HTML, CSS and JavaScript to showcase my skills,
+                    education and projects.
+                </p>
+
+                <div class="project-tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="https://github.com/pranviaggarwal26" target="_blank" class="project-link">
+                    View on GitHub <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="project-card upcoming">
+                <div class="project-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+
+                <h3>More Projects Coming Soon</h3>
+
+                <p>
+                    Currently exploring new ideas and developing
+                    projects to strengthen my programming and
+                    technical skills.
+                </p>
+
+                <div class="project-tech">
+                    <span>Learning</span>
+                    <span>Building</span>
+                </div>
+
+                <span class="project-link">Coming Soon</span>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section alternate-section">
+        <div class="section-heading">
+            <p class="section-label">LET'S CONNECT</p>
+            <h2>Get In <span>Touch</span></h2>
+        </div>
+
+        <p class="contact-description">
+            I'm always open to connecting with people, learning
+            about new opportunities and collaborating on interesting projects.
+        </p>
+
+        <div class="contact-links">
+            <a href="pranviaggarwal26@gmail.com" class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <span>Email Me</span>
+            </a>
+
+            <a href="https://linkedin.com/in/pranvi-aggarwal-53223a3a0/" target="_blank" class="contact-card">
+                <i class="fab fa-linkedin"></i>
+                <span>LinkedIn</span>
+            </a>
+
+            <a href="https://github.com/pranviaggarwal26" target="_blank" class="contact-card">
+                <i class="fab fa-github"></i>
+                <span>GitHub</span>
+            </a>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>Designed & Built by <span>Pranvi Aggarwal</span></p>
+        <p>© <span id="year"></span> All Rights Reserved.</p>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
